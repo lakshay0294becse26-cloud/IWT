@@ -1,0 +1,39 @@
+<!-- Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; margin: 20px; }
+    h1 { color: navy; text-align: center; }
+    #name { color: blue; font-size: 24px; }
+    .bio { background: lightblue; padding: 10px; }
+    a[href^="https"] { color: green; }
+    a[target="_blank"] { text-decoration: none; }
+    ul.skills li { color: purple; }
+    ul.skills li.skill { color: orange; }
+    p.bio, p.note { background: #eef; padding: 6px; }
+    div p { margin-left: 10px; }
+    div > p.first { border-left: 4px solid red; }
+    p { color: gray; }
+    .bio { color: black; }
+    #bio-text { color: crimson; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div>
+    <p id="name">Satyam Arya</p>
+    <p class="first bio" id="bio-text">Roll No. 2610991076 | B.E. (CSE) | Sem 1</p>
+    <p class="note">This paragraph inherits the font and uses the class selector.</p>
+  </div>
+  <h3>Skills</h3>
+  <ul class="skills">
+    <li>HTML</li>
+    <li class="skill">CSS</li>
+    <li class="skill">JavaScript</li>
+  </ul>
+  <p>Visit: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+</body>
+</html>
