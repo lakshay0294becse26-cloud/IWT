@@ -1,0 +1,23 @@
+<!-- Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes. -->
+
+# 1. Update content (index.html)
+# - Code Carnival 2025 ... open till 10 March 2025
+# + Code Carnival 2026 ... registrations are now open
+
+# 2. Correct broken links
+# nav: events.htm -> events.html
+# nav: contct.html -> contact.html
+# contact.html: images/logo.png -> logo.png
+
+# 3. Re-run the link checker
+python linkcheck.py site
+
+# 4. Validate HTML and CSS
+# W3C validator
+# Check alt text, labels, headings and contrast
+# Test responsive behaviour at 1366px, 768px and 375px
+
+# 5. Publish changes
+git add .
+git commit -m "Maintenance: update content and fix broken links"
+git push origin main
